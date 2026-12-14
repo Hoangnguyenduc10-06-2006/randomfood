@@ -1,0 +1,31 @@
+{
+  "name": "Chốt Kèo! — Hôm nay ăn gì, chơi gì?",
+  "short_name": "Chốt Kèo!",
+  "description": "Công cụ giúp nhóm bạn hoặc cặp đôi chốt nhanh hôm nay ăn gì, chơi gì, đi đâu tại Hà Nội.",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#F8FAFC",
+  "theme_color": "#FF5A36",
+  "lang": "vi",
+  "orientation": "portrait",
+  "icons": [
+    {
+      "src": "/icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any"
+    },
+    {
+      "src": "/icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any maskable"
+    },
+    {
+      "src": "/icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
+  ]
+}
